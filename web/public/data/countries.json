@@ -1,0 +1,342 @@
+[
+  {
+    "country": "Algeria",
+    "iso_code": "DZA",
+    "share_2022": 0.29
+  },
+  {
+    "country": "Argentina",
+    "iso_code": "ARG",
+    "share_2022": 12.81
+  },
+  {
+    "country": "Australia",
+    "iso_code": "AUS",
+    "share_2022": 14.46
+  },
+  {
+    "country": "Austria",
+    "iso_code": "AUT",
+    "share_2022": 36.61
+  },
+  {
+    "country": "Azerbaijan",
+    "iso_code": "AZE",
+    "share_2022": 2.5
+  },
+  {
+    "country": "Bangladesh",
+    "iso_code": "BGD",
+    "share_2022": 0.75
+  },
+  {
+    "country": "Belarus",
+    "iso_code": "BLR",
+    "share_2022": 1.0
+  },
+  {
+    "country": "Belgium",
+    "iso_code": "BEL",
+    "share_2022": 10.69
+  },
+  {
+    "country": "Brazil",
+    "iso_code": "BRA",
+    "share_2022": 48.73
+  },
+  {
+    "country": "Bulgaria",
+    "iso_code": "BGR",
+    "share_2022": 12.63
+  },
+  {
+    "country": "Canada",
+    "iso_code": "CAN",
+    "share_2022": 30.62
+  },
+  {
+    "country": "Chile",
+    "iso_code": "CHL",
+    "share_2022": 28.11
+  },
+  {
+    "country": "China",
+    "iso_code": "CHN",
+    "share_2022": 16.02
+  },
+  {
+    "country": "Colombia",
+    "iso_code": "COL",
+    "share_2022": 30.85
+  },
+  {
+    "country": "Croatia",
+    "iso_code": "HRV",
+    "share_2022": 26.92
+  },
+  {
+    "country": "Czechia",
+    "iso_code": "CZE",
+    "share_2022": 7.42
+  },
+  {
+    "country": "Denmark",
+    "iso_code": "DNK",
+    "share_2022": 43.04
+  },
+  {
+    "country": "Ecuador",
+    "iso_code": "ECU",
+    "share_2022": 30.13
+  },
+  {
+    "country": "Egypt",
+    "iso_code": "EGY",
+    "share_2022": 5.65
+  },
+  {
+    "country": "Estonia",
+    "iso_code": "EST",
+    "share_2022": 15.27
+  },
+  {
+    "country": "Finland",
+    "iso_code": "FIN",
+    "share_2022": 38.5
+  },
+  {
+    "country": "France",
+    "iso_code": "FRA",
+    "share_2022": 14.62
+  },
+  {
+    "country": "Germany",
+    "iso_code": "DEU",
+    "share_2022": 21.26
+  },
+  {
+    "country": "Greece",
+    "iso_code": "GRC",
+    "share_2022": 19.89
+  },
+  {
+    "country": "Hong Kong",
+    "iso_code": "HKG",
+    "share_2022": 0.38
+  },
+  {
+    "country": "Hungary",
+    "iso_code": "HUN",
+    "share_2022": 9.12
+  },
+  {
+    "country": "India",
+    "iso_code": "IND",
+    "share_2022": 10.4
+  },
+  {
+    "country": "Indonesia",
+    "iso_code": "IDN",
+    "share_2022": 10.21
+  },
+  {
+    "country": "Iran",
+    "iso_code": "IRN",
+    "share_2022": 0.73
+  },
+  {
+    "country": "Ireland",
+    "iso_code": "IRL",
+    "share_2022": 20.13
+  },
+  {
+    "country": "Israel",
+    "iso_code": "ISR",
+    "share_2022": 6.47
+  },
+  {
+    "country": "Italy",
+    "iso_code": "ITA",
+    "share_2022": 16.6
+  },
+  {
+    "country": "Japan",
+    "iso_code": "JPN",
+    "share_2022": 12.51
+  },
+  {
+    "country": "Kazakhstan",
+    "iso_code": "KAZ",
+    "share_2022": 4.04
+  },
+  {
+    "country": "Latvia",
+    "iso_code": "LVA",
+    "share_2022": 26.91
+  },
+  {
+    "country": "Lithuania",
+    "iso_code": "LTU",
+    "share_2022": 12.49
+  },
+  {
+    "country": "Luxembourg",
+    "iso_code": "LUX",
+    "share_2022": 10.85
+  },
+  {
+    "country": "Malaysia",
+    "iso_code": "MYS",
+    "share_2022": 8.15
+  },
+  {
+    "country": "Mexico",
+    "iso_code": "MEX",
+    "share_2022": 8.96
+  },
+  {
+    "country": "Morocco",
+    "iso_code": "MAR",
+    "share_2022": 7.26
+  },
+  {
+    "country": "Netherlands",
+    "iso_code": "NLD",
+    "share_2022": 14.38
+  },
+  {
+    "country": "New Zealand",
+    "iso_code": "NZL",
+    "share_2022": 43.07
+  },
+  {
+    "country": "North Macedonia",
+    "iso_code": "MKD",
+    "share_2022": 13.74
+  },
+  {
+    "country": "Norway",
+    "iso_code": "NOR",
+    "share_2022": 71.63
+  },
+  {
+    "country": "Pakistan",
+    "iso_code": "PAK",
+    "share_2022": 10.86
+  },
+  {
+    "country": "Peru",
+    "iso_code": "PER",
+    "share_2022": 27.61
+  },
+  {
+    "country": "Philippines",
+    "iso_code": "PHL",
+    "share_2022": 12.51
+  },
+  {
+    "country": "Poland",
+    "iso_code": "POL",
+    "share_2022": 9.37
+  },
+  {
+    "country": "Portugal",
+    "iso_code": "PRT",
+    "share_2022": 28.97
+  },
+  {
+    "country": "Romania",
+    "iso_code": "ROU",
+    "share_2022": 18.1
+  },
+  {
+    "country": "Russia",
+    "iso_code": "RUS",
+    "share_2022": 6.71
+  },
+  {
+    "country": "Slovakia",
+    "iso_code": "SVK",
+    "share_2022": 10.3
+  },
+  {
+    "country": "Slovenia",
+    "iso_code": "SVN",
+    "share_2022": 15.55
+  },
+  {
+    "country": "South Africa",
+    "iso_code": "ZAF",
+    "share_2022": 3.88
+  },
+  {
+    "country": "South Korea",
+    "iso_code": "KOR",
+    "share_2022": 4.31
+  },
+  {
+    "country": "Spain",
+    "iso_code": "ESP",
+    "share_2022": 21.03
+  },
+  {
+    "country": "Sweden",
+    "iso_code": "SWE",
+    "share_2022": 53.31
+  },
+  {
+    "country": "Switzerland",
+    "iso_code": "CHE",
+    "share_2022": 33.08
+  },
+  {
+    "country": "Taiwan",
+    "iso_code": "TWN",
+    "share_2022": 4.41
+  },
+  {
+    "country": "Thailand",
+    "iso_code": "THA",
+    "share_2022": 7.33
+  },
+  {
+    "country": "Trinidad and Tobago",
+    "iso_code": "TTO",
+    "share_2022": 0.01
+  },
+  {
+    "country": "Turkey",
+    "iso_code": "TUR",
+    "share_2022": 18.84
+  },
+  {
+    "country": "Ukraine",
+    "iso_code": "UKR",
+    "share_2022": 7.43
+  },
+  {
+    "country": "United Kingdom",
+    "iso_code": "GBR",
+    "share_2022": 19.34
+  },
+  {
+    "country": "United States",
+    "iso_code": "USA",
+    "share_2022": 11.32
+  },
+  {
+    "country": "Uzbekistan",
+    "iso_code": "UZB",
+    "share_2022": 2.44
+  },
+  {
+    "country": "Venezuela",
+    "iso_code": "VEN",
+    "share_2022": 28.32
+  },
+  {
+    "country": "Vietnam",
+    "iso_code": "VNM",
+    "share_2022": 26.75
+  }
+]

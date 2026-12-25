@@ -1,0 +1,546 @@
+[
+  {
+    "country": "Algeria",
+    "share_2022": 0.29,
+    "share_2027": 2.1,
+    "change_pp": 1.8,
+    "renewable_growth_2022_pct": 12.07,
+    "energy_growth_2022_pct": -2.59
+  },
+  {
+    "country": "Argentina",
+    "share_2022": 12.81,
+    "share_2027": 16.2,
+    "change_pp": 3.4,
+    "renewable_growth_2022_pct": 18.07,
+    "energy_growth_2022_pct": 3.66
+  },
+  {
+    "country": "Australia",
+    "share_2022": 14.46,
+    "share_2027": 19.3,
+    "change_pp": 4.8,
+    "renewable_growth_2022_pct": 16.92,
+    "energy_growth_2022_pct": 4.31
+  },
+  {
+    "country": "Austria",
+    "share_2022": 36.61,
+    "share_2027": 39.0,
+    "change_pp": 2.4,
+    "renewable_growth_2022_pct": -4.09,
+    "energy_growth_2022_pct": -5.46
+  },
+  {
+    "country": "Azerbaijan",
+    "share_2022": 2.5,
+    "share_2027": 4.6,
+    "change_pp": 2.1,
+    "renewable_growth_2022_pct": 20.5,
+    "energy_growth_2022_pct": -0.76
+  },
+  {
+    "country": "Bangladesh",
+    "share_2022": 0.75,
+    "share_2027": 0.5,
+    "change_pp": -0.3,
+    "renewable_growth_2022_pct": 12.34,
+    "energy_growth_2022_pct": 3.97
+  },
+  {
+    "country": "Belarus",
+    "share_2022": 1.0,
+    "share_2027": 2.5,
+    "change_pp": 1.5,
+    "renewable_growth_2022_pct": 5.08,
+    "energy_growth_2022_pct": -2.88
+  },
+  {
+    "country": "Belgium",
+    "share_2022": 10.69,
+    "share_2027": 15.3,
+    "change_pp": 4.6,
+    "renewable_growth_2022_pct": 3.21,
+    "energy_growth_2022_pct": -7.82
+  },
+  {
+    "country": "Brazil",
+    "share_2022": 48.73,
+    "share_2027": 51.0,
+    "change_pp": 2.3,
+    "renewable_growth_2022_pct": 13.19,
+    "energy_growth_2022_pct": 4.32
+  },
+  {
+    "country": "Bulgaria",
+    "share_2022": 12.63,
+    "share_2027": 16.4,
+    "change_pp": 3.8,
+    "renewable_growth_2022_pct": -3.78,
+    "energy_growth_2022_pct": 4.48
+  },
+  {
+    "country": "Canada",
+    "share_2022": 30.62,
+    "share_2027": 32.3,
+    "change_pp": 1.7,
+    "renewable_growth_2022_pct": 3.5,
+    "energy_growth_2022_pct": 2.21
+  },
+  {
+    "country": "Chile",
+    "share_2022": 28.11,
+    "share_2027": 30.6,
+    "change_pp": 2.5,
+    "renewable_growth_2022_pct": 20.26,
+    "energy_growth_2022_pct": 4.18
+  },
+  {
+    "country": "China",
+    "share_2022": 16.02,
+    "share_2027": 18.4,
+    "change_pp": 2.4,
+    "renewable_growth_2022_pct": 8.6,
+    "energy_growth_2022_pct": 0.92
+  },
+  {
+    "country": "Colombia",
+    "share_2022": 30.85,
+    "share_2027": 30.4,
+    "change_pp": -0.5,
+    "renewable_growth_2022_pct": 5.56,
+    "energy_growth_2022_pct": 6.1
+  },
+  {
+    "country": "Croatia",
+    "share_2022": 26.92,
+    "share_2027": 31.3,
+    "change_pp": 4.4,
+    "renewable_growth_2022_pct": -12.9,
+    "energy_growth_2022_pct": -3.79
+  },
+  {
+    "country": "Czechia",
+    "share_2022": 7.42,
+    "share_2027": 9.6,
+    "change_pp": 2.2,
+    "renewable_growth_2022_pct": -1.21,
+    "energy_growth_2022_pct": -0.48
+  },
+  {
+    "country": "Denmark",
+    "share_2022": 43.04,
+    "share_2027": 48.7,
+    "change_pp": 5.7,
+    "renewable_growth_2022_pct": 6.81,
+    "energy_growth_2022_pct": 0.63
+  },
+  {
+    "country": "Ecuador",
+    "share_2022": 30.13,
+    "share_2027": 32.0,
+    "change_pp": 1.9,
+    "renewable_growth_2022_pct": -4.02,
+    "energy_growth_2022_pct": 3.07
+  },
+  {
+    "country": "Egypt",
+    "share_2022": 5.65,
+    "share_2027": 6.9,
+    "change_pp": 1.2,
+    "renewable_growth_2022_pct": -3.5,
+    "energy_growth_2022_pct": 4.96
+  },
+  {
+    "country": "Estonia",
+    "share_2022": 15.27,
+    "share_2027": 20.3,
+    "change_pp": 5.0,
+    "renewable_growth_2022_pct": 2.92,
+    "energy_growth_2022_pct": 0.07
+  },
+  {
+    "country": "Finland",
+    "share_2022": 38.5,
+    "share_2027": 44.4,
+    "change_pp": 5.9,
+    "renewable_growth_2022_pct": 10.22,
+    "energy_growth_2022_pct": 2.17
+  },
+  {
+    "country": "France",
+    "share_2022": 14.62,
+    "share_2027": 18.5,
+    "change_pp": 3.9,
+    "renewable_growth_2022_pct": -3.86,
+    "energy_growth_2022_pct": -10.77
+  },
+  {
+    "country": "Germany",
+    "share_2022": 21.26,
+    "share_2027": 26.8,
+    "change_pp": 5.5,
+    "renewable_growth_2022_pct": 7.41,
+    "energy_growth_2022_pct": -3.75
+  },
+  {
+    "country": "Greece",
+    "share_2022": 19.89,
+    "share_2027": 22.6,
+    "change_pp": 2.7,
+    "renewable_growth_2022_pct": 3.32,
+    "energy_growth_2022_pct": 4.4
+  },
+  {
+    "country": "Hong Kong",
+    "share_2022": 0.38,
+    "share_2027": 2.2,
+    "change_pp": 1.8,
+    "renewable_growth_2022_pct": 9.59,
+    "energy_growth_2022_pct": -10.28
+  },
+  {
+    "country": "Hungary",
+    "share_2022": 9.12,
+    "share_2027": 11.8,
+    "change_pp": 2.7,
+    "renewable_growth_2022_pct": 6.89,
+    "energy_growth_2022_pct": -6.43
+  },
+  {
+    "country": "India",
+    "share_2022": 10.4,
+    "share_2027": 12.3,
+    "change_pp": 1.9,
+    "renewable_growth_2022_pct": 13.8,
+    "energy_growth_2022_pct": 5.62
+  },
+  {
+    "country": "Indonesia",
+    "share_2022": 10.21,
+    "share_2027": 11.9,
+    "change_pp": 1.7,
+    "renewable_growth_2022_pct": 15.42,
+    "energy_growth_2022_pct": 25.99
+  },
+  {
+    "country": "Iran",
+    "share_2022": 0.73,
+    "share_2027": 2.3,
+    "change_pp": 1.6,
+    "renewable_growth_2022_pct": -43.43,
+    "energy_growth_2022_pct": 0.47
+  },
+  {
+    "country": "Ireland",
+    "share_2022": 20.13,
+    "share_2027": 26.5,
+    "change_pp": 6.4,
+    "renewable_growth_2022_pct": 15.62,
+    "energy_growth_2022_pct": 5.69
+  },
+  {
+    "country": "Israel",
+    "share_2022": 6.47,
+    "share_2027": 7.7,
+    "change_pp": 1.2,
+    "renewable_growth_2022_pct": 30.41,
+    "energy_growth_2022_pct": 4.84
+  },
+  {
+    "country": "Italy",
+    "share_2022": 16.6,
+    "share_2027": 20.2,
+    "change_pp": 3.6,
+    "renewable_growth_2022_pct": -11.42,
+    "energy_growth_2022_pct": -3.07
+  },
+  {
+    "country": "Japan",
+    "share_2022": 12.51,
+    "share_2027": 15.2,
+    "change_pp": 2.7,
+    "renewable_growth_2022_pct": 5.19,
+    "energy_growth_2022_pct": -0.56
+  },
+  {
+    "country": "Kazakhstan",
+    "share_2022": 4.04,
+    "share_2027": 6.6,
+    "change_pp": 2.6,
+    "renewable_growth_2022_pct": 6.34,
+    "energy_growth_2022_pct": 6.43
+  },
+  {
+    "country": "Latvia",
+    "share_2022": 26.91,
+    "share_2027": 29.5,
+    "change_pp": 2.6,
+    "renewable_growth_2022_pct": -1.03,
+    "energy_growth_2022_pct": -6.44
+  },
+  {
+    "country": "Lithuania",
+    "share_2022": 12.49,
+    "share_2027": 18.5,
+    "change_pp": 6.0,
+    "renewable_growth_2022_pct": -8.9,
+    "energy_growth_2022_pct": -9.24
+  },
+  {
+    "country": "Luxembourg",
+    "share_2022": 10.85,
+    "share_2027": 15.6,
+    "change_pp": 4.7,
+    "renewable_growth_2022_pct": -3.57,
+    "energy_growth_2022_pct": -9.71
+  },
+  {
+    "country": "Malaysia",
+    "share_2022": 8.15,
+    "share_2027": 8.6,
+    "change_pp": 0.4,
+    "renewable_growth_2022_pct": 5.45,
+    "energy_growth_2022_pct": 5.59
+  },
+  {
+    "country": "Mexico",
+    "share_2022": 8.96,
+    "share_2027": 12.2,
+    "change_pp": 3.2,
+    "renewable_growth_2022_pct": -0.4,
+    "energy_growth_2022_pct": 9.21
+  },
+  {
+    "country": "Morocco",
+    "share_2022": 7.26,
+    "share_2027": 12.3,
+    "change_pp": 5.0,
+    "renewable_growth_2022_pct": -7.97,
+    "energy_growth_2022_pct": -4.3
+  },
+  {
+    "country": "Netherlands",
+    "share_2022": 14.38,
+    "share_2027": 20.8,
+    "change_pp": 6.4,
+    "renewable_growth_2022_pct": 16.43,
+    "energy_growth_2022_pct": -3.12
+  },
+  {
+    "country": "New Zealand",
+    "share_2022": 43.07,
+    "share_2027": 45.6,
+    "change_pp": 2.5,
+    "renewable_growth_2022_pct": 6.19,
+    "energy_growth_2022_pct": -1.05
+  },
+  {
+    "country": "North Macedonia",
+    "share_2022": 13.74,
+    "share_2027": 15.9,
+    "change_pp": 2.2,
+    "renewable_growth_2022_pct": -7.36,
+    "energy_growth_2022_pct": 2.69
+  },
+  {
+    "country": "Norway",
+    "share_2022": 71.63,
+    "share_2027": 73.6,
+    "change_pp": 2.0,
+    "renewable_growth_2022_pct": -8.3,
+    "energy_growth_2022_pct": -7.44
+  },
+  {
+    "country": "Pakistan",
+    "share_2022": 10.86,
+    "share_2027": 12.9,
+    "change_pp": 2.0,
+    "renewable_growth_2022_pct": -2.61,
+    "energy_growth_2022_pct": -7.68
+  },
+  {
+    "country": "Peru",
+    "share_2022": 27.61,
+    "share_2027": 32.7,
+    "change_pp": 5.1,
+    "renewable_growth_2022_pct": -5.72,
+    "energy_growth_2022_pct": 5.53
+  },
+  {
+    "country": "Philippines",
+    "share_2022": 12.51,
+    "share_2027": 13.7,
+    "change_pp": 1.2,
+    "renewable_growth_2022_pct": 7.17,
+    "energy_growth_2022_pct": 7.29
+  },
+  {
+    "country": "Poland",
+    "share_2022": 9.37,
+    "share_2027": 13.4,
+    "change_pp": 4.0,
+    "renewable_growth_2022_pct": 16.04,
+    "energy_growth_2022_pct": -2.25
+  },
+  {
+    "country": "Portugal",
+    "share_2022": 28.97,
+    "share_2027": 34.6,
+    "change_pp": 5.6,
+    "renewable_growth_2022_pct": -15.88,
+    "energy_growth_2022_pct": -3.23
+  },
+  {
+    "country": "Romania",
+    "share_2022": 18.1,
+    "share_2027": 21.8,
+    "change_pp": 3.7,
+    "renewable_growth_2022_pct": -11.71,
+    "energy_growth_2022_pct": -6.86
+  },
+  {
+    "country": "Russia",
+    "share_2022": 6.71,
+    "share_2027": 8.5,
+    "change_pp": 1.8,
+    "renewable_growth_2022_pct": -7.01,
+    "energy_growth_2022_pct": -8.23
+  },
+  {
+    "country": "Slovakia",
+    "share_2022": 10.3,
+    "share_2027": 11.7,
+    "change_pp": 1.4,
+    "renewable_growth_2022_pct": -4.59,
+    "energy_growth_2022_pct": -2.04
+  },
+  {
+    "country": "Slovenia",
+    "share_2022": 15.55,
+    "share_2027": 18.8,
+    "change_pp": 3.3,
+    "renewable_growth_2022_pct": -27.42,
+    "energy_growth_2022_pct": -4.91
+  },
+  {
+    "country": "South Africa",
+    "share_2022": 3.88,
+    "share_2027": 6.7,
+    "change_pp": 2.8,
+    "renewable_growth_2022_pct": 8.06,
+    "energy_growth_2022_pct": -3.65
+  },
+  {
+    "country": "South Korea",
+    "share_2022": 4.31,
+    "share_2027": 6.4,
+    "change_pp": 2.1,
+    "renewable_growth_2022_pct": 20.95,
+    "energy_growth_2022_pct": 1.15
+  },
+  {
+    "country": "Spain",
+    "share_2022": 21.03,
+    "share_2027": 24.6,
+    "change_pp": 3.6,
+    "renewable_growth_2022_pct": -3.56,
+    "energy_growth_2022_pct": 3.61
+  },
+  {
+    "country": "Sweden",
+    "share_2022": 53.31,
+    "share_2027": 57.1,
+    "change_pp": 3.8,
+    "renewable_growth_2022_pct": 2.75,
+    "energy_growth_2022_pct": 0.35
+  },
+  {
+    "country": "Switzerland",
+    "share_2022": 33.08,
+    "share_2027": 37.4,
+    "change_pp": 4.3,
+    "renewable_growth_2022_pct": -13.7,
+    "energy_growth_2022_pct": -2.41
+  },
+  {
+    "country": "Taiwan",
+    "share_2022": 4.41,
+    "share_2027": 6.7,
+    "change_pp": 2.3,
+    "renewable_growth_2022_pct": 39.18,
+    "energy_growth_2022_pct": -3.97
+  },
+  {
+    "country": "Thailand",
+    "share_2022": 7.33,
+    "share_2027": 10.3,
+    "change_pp": 3.0,
+    "renewable_growth_2022_pct": 2.79,
+    "energy_growth_2022_pct": 1.12
+  },
+  {
+    "country": "Trinidad and Tobago",
+    "share_2022": 0.01,
+    "share_2027": 0.4,
+    "change_pp": 0.4,
+    "renewable_growth_2022_pct": 0.0,
+    "energy_growth_2022_pct": -3.07
+  },
+  {
+    "country": "Turkey",
+    "share_2022": 18.84,
+    "share_2027": 22.0,
+    "change_pp": 3.2,
+    "renewable_growth_2022_pct": 15.34,
+    "energy_growth_2022_pct": 0.7
+  },
+  {
+    "country": "Ukraine",
+    "share_2022": 7.43,
+    "share_2027": 11.2,
+    "change_pp": 3.8,
+    "renewable_growth_2022_pct": -15.75,
+    "energy_growth_2022_pct": -30.69
+  },
+  {
+    "country": "United Kingdom",
+    "share_2022": 19.34,
+    "share_2027": 23.9,
+    "change_pp": 4.6,
+    "renewable_growth_2022_pct": 9.55,
+    "energy_growth_2022_pct": 1.63
+  },
+  {
+    "country": "United States",
+    "share_2022": 11.32,
+    "share_2027": 15.0,
+    "change_pp": 3.7,
+    "renewable_growth_2022_pct": 10.6,
+    "energy_growth_2022_pct": 2.69
+  },
+  {
+    "country": "Uzbekistan",
+    "share_2022": 2.44,
+    "share_2027": 2.8,
+    "change_pp": 0.4,
+    "renewable_growth_2022_pct": 8.26,
+    "energy_growth_2022_pct": 3.92
+  },
+  {
+    "country": "Venezuela",
+    "share_2022": 28.32,
+    "share_2027": 27.8,
+    "change_pp": -0.5,
+    "renewable_growth_2022_pct": -2.15,
+    "energy_growth_2022_pct": 5.2
+  },
+  {
+    "country": "Vietnam",
+    "share_2022": 26.75,
+    "share_2027": 27.2,
+    "change_pp": 0.4,
+    "renewable_growth_2022_pct": 24.97,
+    "energy_growth_2022_pct": 5.68
+  }
+]
