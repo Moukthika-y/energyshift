@@ -3,6 +3,7 @@ import Home from './pages/Home'
 import Explore from './pages/Explore'
 import Movers from './pages/Movers'
 import Accuracy from './pages/Accuracy'
+import Compare from './pages/Compare'
 
 const links = [
   ['Explore', '/explore'],
@@ -15,6 +16,8 @@ const links = [
 function Placeholder({ name }) {
   return <p className="text-stone-500">{name} page coming soon.</p>
 }
+
+
 
 export default function App() {
   return (
@@ -45,6 +48,7 @@ export default function App() {
             <Route path="/explore" element={<Explore />} />
             <Route path="/movers" element={<Movers />} />
             <Route path="/accuracy" element={<Accuracy />} />
+            <Route path="/compare" element={<Compare />} />
             {links
               .filter(([, to]) => !['/explore', '/movers', '/accuracy'].includes(to))
               .map(([label, to]) => (
