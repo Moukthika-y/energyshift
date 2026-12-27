@@ -1,0 +1,46 @@
+{
+  "last_data_year": 2022,
+  "horizons": [
+    {
+      "horizon": 1,
+      "forecast_year": 2023,
+      "baseline_mae": 1.483,
+      "model_mae": 1.417,
+      "improvement_pct": 4.4
+    },
+    {
+      "horizon": 2,
+      "forecast_year": 2024,
+      "baseline_mae": 2.1,
+      "model_mae": 1.803,
+      "improvement_pct": 14.2
+    },
+    {
+      "horizon": 3,
+      "forecast_year": 2025,
+      "baseline_mae": 2.719,
+      "model_mae": 1.917,
+      "improvement_pct": 29.5
+    },
+    {
+      "horizon": 4,
+      "forecast_year": 2026,
+      "baseline_mae": 3.099,
+      "model_mae": 2.274,
+      "improvement_pct": 26.6
+    },
+    {
+      "horizon": 5,
+      "forecast_year": 2027,
+      "baseline_mae": 3.402,
+      "model_mae": 2.554,
+      "improvement_pct": 24.9
+    }
+  ],
+  "covid": {
+    "model_mae_all": 1.401,
+    "baseline_mae_all": 1.483,
+    "model_mae_excl_2020": 1.352,
+    "baseline_mae_excl_2020": 1.653
+  }
+}

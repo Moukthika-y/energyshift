@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import ForecastChart from '../components/ForecastChart'
+import { getJson } from '../api'
 
 export default function Explore() {
   const [params, setParams] = useSearchParams()
@@ -10,9 +11,9 @@ export default function Explore() {
 
   useEffect(() => {
     Promise.all([
-      fetch('/data/countries.json').then((r) => r.json()),
-      fetch('/data/history.json').then((r) => r.json()),
-      fetch('/data/forecasts.json').then((r) => r.json()),
+      getJson('countries'),
+      getJson('history'),
+      getJson('forecasts'),
     ]).then(([c, h, f]) => {
       setCountries(c)
       setHistory(h)

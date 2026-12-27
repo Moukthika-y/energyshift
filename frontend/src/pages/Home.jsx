@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import ForecastChart from '../components/ForecastChart'
+import { getJson } from '../api'
 
 export default function Home() {
   const [countries, setCountries] = useState([])
@@ -11,9 +12,9 @@ export default function Home() {
   // Load the three JSON files once, when the page first appears
   useEffect(() => {
     Promise.all([
-      fetch('/data/countries.json').then((r) => r.json()),
-      fetch('/data/history.json').then((r) => r.json()),
-      fetch('/data/forecasts.json').then((r) => r.json()),
+      getJson('countries'),
+      getJson('history'),
+      getJson('forecasts'),
     ]).then(([c, h, f]) => {
       setCountries(c)
       setHistory(h)

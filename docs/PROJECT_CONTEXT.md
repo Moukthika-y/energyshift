@@ -23,10 +23,15 @@ finished code. How to help:
 
 ## Stack
 - Frontend: React + Vite, Tailwind CSS v4, Recharts, React Router. Folder: /web
-- Data: JSON files in /web/public/data, loaded ONLY through src/api.js (getJson)
-  so switching to a backend later means changing one line.
-- Backend (not built yet): FastAPI serving the same JSON, then a what-if simulator
-  using joblib-saved models.
+- Data access: every page loads data ONLY through `src/api.js` (`getJson`).
+  - If `VITE_API_URL` is set, requests go to the backend, e.g. `${VITE_API_URL}/forecasts`.
+  - If it is not set, `getJson` reads the static files in `/web/public/data`.
+  - Local dev value lives in `web/.env.development`:
+    `VITE_API_URL=http://localhost:8000/api` (restart `npm run dev` after changing it).
+- Backend: FastAPI, folder /api. Serves the five datasets at `/api/{name}`
+  (countries, history, forecasts, accuracy, movers) plus `/api/country/{name}` and
+  `/api/health`. Interactive docs at http://localhost:8000/docs.
+- Next backend step: what-if simulator using joblib-saved models.
 - Hosting plan: Vercel (frontend), Render (backend).
 
 ## Data contract (exported from the notebook, 68 countries)
@@ -39,11 +44,35 @@ finished code. How to help:
 - movers.json: [{country, share_2022, share_2027, change_pp,
   renewable_growth_2022_pct, energy_growth_2022_pct}]
 
+## Frontend conventions
+- Explore: country chosen with `/explore?country=Name`.
+- Compare: up to 4 countries, `/compare?country=A&country=B`. Order of priority:
+  address bar, then last choice saved in localStorage (`compare-countries`),
+  then the first two countries.
+- Years shown in text should come from the data, not be hard-coded.
+
 ## Status
-Done and working: Home, Explore, Movers,Accuracy
-To do (in order): Compare, About, FastAPI backend (+ switch api.js to it),
-deploy, README with screenshots, stretch: what-if simulator, world map, dark mode.
+- Frontend core DONE: all six pages (Home, Explore, Compare, Movers, Accuracy,
+  About), pushed to GitHub.
+- Backend DONE locally: FastAPI serving the data at /api/...; the frontend reads it
+  through api.js when VITE_API_URL is set.
+To do (in order): deploy the frontend to Vercel (static JSON, with web/vercel.json
+rewrite so React Router pages survive a refresh), README with screenshots, what-if
+simulator (saved model + a /predict endpoint), deploy the backend to Render, then
+stretch: world map, forecast vs actual page, dark mode.
+
+## Gotchas
+- Never commit a `.env` that points to localhost: Vite bakes it into the production
+  build and the live site would break. Use `.env.development`.
+- When the backend is deployed, add the Vercel address to `allow_origins` (CORS) in
+  main.py. Free backend hosting may sleep, so keep the static fallback working.
+- After re-exporting from the notebook, copy the five JSON files to every place that
+  holds them (web/public/data, and the backend's data folder if it has its own).
+- NaN is not valid JSON: check exports with Ctrl+F for `NaN`.
 
 ## Environment
 Windows laptop, VS Code, Node LTS, Git. Notebook run in JupyterLab.
-Run the site: cd web, npm run dev (http://localhost:5173)
+Run the site: `cd web`, `npm run dev` (http://localhost:5173)
+Run the backend: `cd api`, activate the virtual environment
+(Windows: `.venv\Scripts\activate`), then `uvicorn main:app --reload`
+(http://localhost:8000)
