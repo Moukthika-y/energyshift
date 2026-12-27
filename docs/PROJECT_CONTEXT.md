@@ -22,11 +22,11 @@ finished code. How to help:
 - World map is a stretch feature, not core.
 
 ## Stack
-- Frontend: React + Vite, Tailwind CSS v4, Recharts, React Router. Folder: /web
+- Frontend: React + Vite, Tailwind CSS v4, Recharts, React Router. Folder: /fronted
 - Data access: every page loads data ONLY through `src/api.js` (`getJson`).
   - If `VITE_API_URL` is set, requests go to the backend, e.g. `${VITE_API_URL}/forecasts`.
-  - If it is not set, `getJson` reads the static files in `/web/public/data`.
-  - Local dev value lives in `web/.env.development`:
+  - If it is not set, `getJson` reads the static files in `/frontend/public/data`.
+  - Local dev value lives in `frontend/.env.development`:
     `VITE_API_URL=http://localhost:8000/api` (restart `npm run dev` after changing it).
 - Backend: FastAPI, folder /api. Serves the five datasets at `/api/{name}`
   (countries, history, forecasts, accuracy, movers) plus `/api/country/{name}` and
@@ -44,6 +44,8 @@ finished code. How to help:
 - movers.json: [{country, share_2022, share_2027, change_pp,
   renewable_growth_2022_pct, energy_growth_2022_pct}]
 
+  data/ is the master. After re-exporting, copy to backend/data and frontend/public/data
+
 ## Frontend conventions
 - Explore: country chosen with `/explore?country=Name`.
 - Compare: up to 4 countries, `/compare?country=A&country=B`. Order of priority:
@@ -56,7 +58,7 @@ finished code. How to help:
   About), pushed to GitHub.
 - Backend DONE locally: FastAPI serving the data at /api/...; the frontend reads it
   through api.js when VITE_API_URL is set.
-To do (in order): deploy the frontend to Vercel (static JSON, with web/vercel.json
+To do (in order): deploy the frontend to Vercel (static JSON, with frontend/vercel.json
 rewrite so React Router pages survive a refresh), README with screenshots, what-if
 simulator (saved model + a /predict endpoint), deploy the backend to Render, then
 stretch: world map, forecast vs actual page, dark mode.
@@ -67,12 +69,12 @@ stretch: world map, forecast vs actual page, dark mode.
 - When the backend is deployed, add the Vercel address to `allow_origins` (CORS) in
   main.py. Free backend hosting may sleep, so keep the static fallback working.
 - After re-exporting from the notebook, copy the five JSON files to every place that
-  holds them (web/public/data, and the backend's data folder if it has its own).
+  holds them (frontend/public/data, and the backend's data folder if it has its own).
 - NaN is not valid JSON: check exports with Ctrl+F for `NaN`.
 
 ## Environment
 Windows laptop, VS Code, Node LTS, Git. Notebook run in JupyterLab.
-Run the site: `cd web`, `npm run dev` (http://localhost:5173)
+Run the site: `cd frontend`, `npm run dev` (http://localhost:5173)
 Run the backend: `cd api`, activate the virtual environment
 (Windows: `.venv\Scripts\activate`), then `uvicorn main:app --reload`
 (http://localhost:8000)
