@@ -1,10 +1,11 @@
 import json
+import os
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
-DATA_DIR = Path(__file__).parent / "data"
+DATA_DIR = Path(__file__).parent.parent / "data"
 DATASETS = ["countries", "history", "forecasts", "accuracy", "movers"]
 
 
@@ -19,9 +20,11 @@ DATA = {name: load(name) for name in DATASETS}
 app = FastAPI(title="EnergyShift API")
 
 # CORS: lets the website (a different address) ask this server for data
+origins = os.getenv("ALLOWED_ORIGINS", "http://localhost:5173").split(",")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=origins,
     allow_methods=["GET"],
     allow_headers=["*"],
 )
