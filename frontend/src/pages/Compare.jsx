@@ -4,19 +4,10 @@ import {
   ResponsiveContainer, LineChart, Line, XAxis, YAxis, Tooltip, CartesianGrid,
 } from 'recharts'
 import { getJson } from '../api'
+import { loadSession, saveSession, KEYS } from '../session'
 
 const COLORS = ['#0f6e56', '#2563eb', '#d97706', '#9333ea']
 const MAX = 4
-
-const STORAGE_KEY = 'compare-countries'
-
-function loadSaved() {
-  try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY)) ?? []
-  } catch {
-    return []
-  }
-}
 
 export default function Compare() {
   const [params, setParams] = useSearchParams()
@@ -36,27 +27,37 @@ export default function Compare() {
     })
   }, [])
 
-  if (!countries.length) return <p className="text-stone-500">Loading…</p>
-
   const names = countries.map((c) => c.country)
 
-const isValid = (c) => names.includes(c)
+  // Keep only real country names, with no repeats, and at most MAX of them
+  const clean = (list) =>
+    Array.isArray(list)
+      ? [...new Set(list.filter((c) => names.includes(c)))].slice(0, MAX)
+      : []
 
-// 1) the address bar, 2) the last saved choice, 3) the first two countries
-let selected = params.getAll('country').filter(isValid).slice(0, MAX)
-if (selected.length === 0) selected = loadSaved().filter(isValid).slice(0, MAX)
-if (selected.length === 0) selected = names.slice(0, 2)
-
-const update = (list) => {
-  const p = new URLSearchParams()
-  list.forEach((c) => p.append('country', c))
-  setParams(p, { replace: true })   // replace: Back button won't step through every change
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(list))
-  } catch {
-    // storage can be blocked (private mode); the page still works without it
+  // Decide which countries to show: URL first, then this tab's session, then the first two
+  let selected = []
+  if (names.length) {
+    const fromUrl = clean(params.getAll('country'))
+    const fromSession = clean(loadSession(KEYS.compare, []))
+    if (fromUrl.length) selected = fromUrl
+    else if (fromSession.length) selected = fromSession
+    else selected = names.slice(0, 2)
   }
-}
+
+  // Remember the choice for this tab
+  const selectedKey = selected.join('|')
+  useEffect(() => {
+    if (selected.length) saveSession(KEYS.compare, selected)
+  }, [selectedKey])
+
+  if (!countries.length) return <p className="text-stone-500">Loading…</p>
+
+  const update = (list) => {
+    const p = new URLSearchParams()
+    list.forEach((c) => p.append('country', c))
+    setParams(p)
+  }
   const add = (c) => {
     if (c && !selected.includes(c) && selected.length < MAX) update([...selected, c])
   }
